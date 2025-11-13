@@ -1,5 +1,9 @@
+//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
+// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class hiWorld {
-    public static void main(String[] args) {
-        System.out.println("Hi World");
+    public static void main() {
+
+        System.out.println("Hi World!");
+
     }
 }
